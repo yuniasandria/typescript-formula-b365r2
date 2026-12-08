@@ -17,9 +17,9 @@ FORMULA = (
     "feature and error path; no stub or TODO code. Verify, then claim "
     "shipped: npm run build (zero errors), npm run lint (zero warnings), "
     "npm test (all green), and a live run proving each feature. Report each "
-    "check's command and result. A single failure voids 'shipped' - fix and "
+    "check's command and result. A single failure voids 'shipped' — fix and "
     "re-verify all four. Variants: [STRICT] adds e2e tests; [FAST] drops "
-    "tests but keeps build+lint. Same four checks, any project - only "
+    "tests but keeps build+lint. Same four checks, any project — only "
     "[BRACKETS] change."
 )
 
